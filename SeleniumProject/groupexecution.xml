@@ -1,0 +1,13 @@
+
+<suite name="Suite">
+<groups>
+<run>
+<include name="smoke"/>
+</run>
+</groups>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="practiceProfiling.GroupExe1"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
